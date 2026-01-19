@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9xgarden Shop</title>
+    <meta name="description" content="Bio 9xgarden-Cây cảnh mini 9xgarden">
+    <link rel="icon" type="image/png" href="assets/images/logo-9xgarden.png">
+    <link rel="stylesheet" href="assets/css/style.css?v=1.1">
+    <!-- Fonts are now loaded locally from assets/fonts -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="mobile-container">
+        <section id="bio" class="section bio-section">
+            <div class="bio-header">
+                <div class="logo-container">
+                    <div class="logo">
+                        <img src="assets/images/logo-shop.png" alt="La Maison Verte Logo">
+                    </div>
+                </div>
+                <p class="tagline">Trạm dừng chân của những tâm hồn cần lặng yên</p>
+            </div>
+
+            <div class="bio-menu">
+                <button class="menu-card" onclick="openMenuModal('website')">
+                    <div class="card-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Website</h3>
+                        <p>Trang web chính thức</p>
+                    </div>
+                    <i class="fas fa-chevron-right card-arrow"></i>
+                </button>
+
+                <button class="menu-card" onclick="openMenuModal('social')">
+                    <div class="card-icon">
+                        <i class="fas fa-share-nodes"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Social</h3>
+                        <p>Mạng xã hội</p>
+                    </div>
+                    <i class="fas fa-chevron-right card-arrow"></i>
+                </button>
+
+                <button class="menu-card" onclick="openMenuModal('contact')">
+                    <div class="card-icon">
+                        <i class="fas fa-address-book"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Contact</h3>
+                        <p>Thông tin liên hệ</p>
+                    </div>
+                    <i class="fas fa-chevron-right card-arrow"></i>
+                </button>
+
+                <a href=https://9xgarden.com/blog" class="menu-card" target="_blank" style="text-decoration: none;">
+                    <div class="card-icon">
+                        <i class="fas fa-blog"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Blog</h3>
+                    </div>
+                    <i class="fas fa-chevron-right card-arrow"></i>
+                </a>
+            </div>
+        </section>
+    </div>
+
+    <div class="menu-modal" id="website-modal" onclick="closeMenuModal(event)">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeMenuModal()"
+                style="position: absolute; top: 15px; right: 15px; width: 40px; height: 40px; border: none; background: transparent; color: white; font-size: 1.5rem; cursor: pointer; z-index: 20;">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-header">
+                <div class="modal-icon">
+                    <i class="fas fa-globe"></i>
+                </div>
+                <h2>Website</h2>
+            </div>
+            <div class="modal-body">
+                <a href="https://9xgarden.com/" class="modal-link" target="_blank">
+                    <i class="fas fa-home"></i>
+                    <span>Trang chủ</span>
+                    <i class="fas fa-external-link-alt"></i>
+                </a>
+                <a href="https://9xgarden.com/dich-vu-workshop-qua-tang-trang-tri-9xgarden" class="modal-link"
+                    target="_blank">
+                    <i class="fas fa-hand-holding-heart"></i>
+                    <span>Dịch vụ</span>
+                    <i class="fas fa-external-link-alt"></i>
+                </a>
+                <a href="https://https://9xgarden.com/cay-canh-mini" class="modal-link" target="_blank">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>Online shop</span>
+                    <i class="fas fa-external-link-alt"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="menu-modal" id="social-modal" onclick="closeMenuModal(event)">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeMenuModal()"
+                style="position: absolute; top: 15px; right: 15px; width: 40px; height: 40px; border: none; background: transparent; color: white; font-size: 1.5rem; cursor: pointer; z-index: 20;">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-header">
+                <div class="modal-icon">
+                    <i class="fas fa-share-nodes"></i>
+                </div>
+                <h2>Social channel</h2>
+            </div>
+            <div class="modal-body">
+                <a href="https://www.facebook.com/9xgarden.official" class="modal-link all" target="_blank">
+                    <i class="fab fa-facebook-f"></i>
+                    <span>Facebook</span>
+                    <i class="fas fa-external-link-alt"></i>
+                </a>
+                <a href="https://www.instagram.com/9xgarden/" class="modal-link all" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                    <span>Instagram</span>
+                    <i class="fas fa-external-link-alt"></i>
+                </a>
+                <a href="https://www.tiktok.com/@9xgarden" class="modal-link all" target="_blank">
+                    <i class="fab fa-tiktok"></i>
+                    <span>TikTok</span>
+                    <i class="fas fa-external-link-alt"></i>
+                </a>
+                <a href="https://www.youtube.com/@9xgarden2015" class="modal-link all" target="_blank">
+                    <i class="fab fa-youtube"></i>
+                    <span>YouTube</span>
+                    <i class="fas fa-external-link-alt"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="menu-modal" id="contact-modal" onclick="closeMenuModal(event)">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeMenuModal()"
+                style="position: absolute; top: 15px; right: 15px; width: 40px; height: 40px; border: none; background: transparent; color: white; font-size: 1.5rem; cursor: pointer; z-index: 20;">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-header">
+                <div class="modal-icon">
+                    <i class="fas fa-address-book"></i>
+                </div>
+                <h2>Contact</h2>
+            </div>
+            <div class="modal-body">
+                <a href="tel:0905187357" class="modal-link">
+                    <i class="fas fa-phone"></i>
+                    <span>(+84) 905 187 357</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#" class="modal-link" target="_blank">
+                    <i class="fas fa-comment-dots"></i>
+                    <span>Chat Messenger</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#" class="modal-link" onclick="copyEmail(event, 'contact@9xgarden.com')">
+                    <i class="fas fa-envelope"></i>
+                    <span>Email</span>
+                    <i class="fas fa-copy"></i>
+                </a>
+                <a href="https://maps.app.goo.gl/vYfVcbAVkoAbGLC39" class="modal-link" target="_blank">
+                    <i class="fas fa-location-dot"></i>
+                    <span>479/38 Phan Văn Trị, Phường An Nhơn, TPHCM</span>
+                    <i class="fas fa-external-link-alt"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
